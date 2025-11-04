@@ -1,11 +1,95 @@
-<div class="o_action_manager"><div class="o_kanban_view o_base_automation_kanban_view o_view_controller o_action o_kanban_selection_available"><div class="o_control_panel d-flex flex-column gap-3 px-3 pt-2 pb-3" data-command-category="actions" style="top: 0px;"><div class="o_control_panel_main d-flex flex-wrap flex-lg-nowrap justify-content-between align-items-lg-start gap-2 gap-lg-3 flex-grow-1"><div class="o_control_panel_breadcrumbs d-flex align-items-center gap-1 order-0 h-lg-100"><div class="o_control_panel_main_buttons d-flex gap-1 d-empty-none d-print-none"><button type="button" class="btn btn-primary o-kanban-button-new" accesskey="c" data-bounce-button=""> New </button><button class="btn btn-secondary o-control-panel-adaptive-dropdown o-dropdown dropdown-toggle dropdown" title="More" aria-expanded="false"><i class="oi oi-fw oi-ellipsis-v"></i></button></div><div class="o_fallback_breadcrumbs d-contents"></div><section class="o_control_panel_breadcrumbs_actions d-contents"><div class="o_cp_action_menus d-flex align-items-center gap-1"><div class="lh-1"><button class="d-print-none btn btn-secondary o-dropdown dropdown-toggle dropdown" data-hotkey="u" data-tooltip="Actions" aria-label="Actions menu" aria-expanded="false"><i class="fa fa-fw fa-cog"></i></button></div></div></section></div><div class="o_control_panel_actions d-empty-none d-flex align-items-center justify-content-start justify-content-lg-around order-2 order-lg-1 w-100 mw-100 w-lg-auto"></div><div class="o_control_panel_navigation d-flex flex-wrap flex-md-nowrap justify-content-end gap-1 gap-xl-3 order-1 order-lg-2 flex-grow-1"><div class="o_cp_switch_buttons btn-group d-print-none"><button class="btn btn-secondary o-dropdown dropdown-toggle dropdown" aria-expanded="false"><i class="oi-fw oi oi-view-kanban"></i></button></div><button class="btn btn-secondary"><i class="fa fa-fw fa-search"></i></button></div></div></div><main class="o_content"><div class="o_kanban_renderer o_renderer d-flex user-select-none o_kanban_ungrouped align-content-start flex-wrap justify-content-start"><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_kanban_record o_kanban_ghost flex-grow-1 flex-md-shrink-1 flex-shrink-0 my-0"></div><div class="o_view_nocontent"><div class="o_nocontent_help"><img class="w-100 w-md-75" src="/base_automation/static/img/automation.svg">
-              <p>
-                Automate <em>everything</em> with Automation Rules
-              </p><p>
-                Send an email when an object changes state, archive records
-                after a month of inactivity or remind yourself to follow-up on
-                tasks when a specific tag is added.
-              </p><p>With Automation Rules, you can automate
-                <em>any</em> workflow.
-              </p>
-            </div></div></div></main></div></div>
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="موقع شخصي مها - مطور ويب ومصمم واجهات.">
+<meta name="keywords" content="مها, مطور ويب, تصميم, Portfolio, HTML, CSS">
+<meta name="author" content="مها">
+
+
+
+
+</head>
+
+    <title>موقعي الشخصي</title>
+  <style>
+    body {
+      font-family: 'Selgoe UI', sans-serif;
+      background-color: #f0f0f0;
+      margin: 0;
+      direction: rtl;
+    }
+    header {
+      background-color: navy;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+      margin: 10px;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color:navy ; 
+    }
+    .projects img {
+      width: 100%;
+      max-width: 300px;
+      margin: 10px 0;
+      border-radius: 5px;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>مرحبا أنا  مها</h1>
+    <p>مطوره ويب ومصممة واجهات</p>
+  </header>
+
+  <section>
+    <h2>اسمي مها احمد مبرجمة حاسوب </h2>
+    <p>أنا مطور ويب محترف أعمل على إنشاء مواقع جذابة وسريعة باستخدام HTML, CSS, وJavaScript. لدي شغف كبير بتجربة المستخدم والتصميم العصري.</p>
+  </section>
+
+  <section class="projects">
+    <h2> مبرجمة مشاريع </h2>
+    <p>بعض المشاريع التي عملت عليها:</p>
+    <img src="nema.jpg" alt="مشروع 1">
+    <img src="refreer.webp" alt="مشروع 2">
+  </section>
+
+  <section>
+    <h2>تواصل معي</h2>
+    <p>البريد لإلكتروني: mahaahamed@.com</p>
+    <p>conned me : 063380033</p>
+  </section>
+  <button onclick="showText()">عرض المزيد</button>
+<p id="extraText" style="display:none;">  لاتردد ف التواصل معنا   .</p>
+
+<script>
+  function showText() {
+    document.getElementById("extraText").style.display = "block";
+  }
+</script>
+
+
+  <footer>
+    <p>© 2025 maha ahmed. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+<h1>
+  deploying to vercel testing 
+</h1>
+
+</html>
